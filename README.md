@@ -1,69 +1,80 @@
-&#x20;\<h1 align="center">Shashank Singh\</h1>
 
-\<p align="center">   \<b>Full Stack Developer | MERN Stack | Generative AI\</b> \</p>
+# Hi, I'm Shashank Singh 👋
 
-\<p align="center">   \<a href="[https://github.com/shashank814](https://github.com/shashank814)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/shashank-singh-92b52b249](https://www.linkedin.com/in/shashank-singh-92b52b249)">LinkedIn\</a> •   \<a href="mailto\:sshingh456\@email.com">Email\</a> \</p>
+### Full Stack Developer | MERN Stack | Generative AI
 
----
-
-### About
-
-I'm a Computer Science undergraduate and Full Stack Developer who enjoys building practical web applications and exploring AI-powered technologies.
-
-- Building full-stack applications using the MERN stack.
-- Exploring LLMs, RAG, LangChain.js and LangGraph.js.
-- Interested in backend engineering, system design and DevOps.
-- Contributing to open-source projects and learning through real-world development.
-
-### Tech Stack
-
-**Languages & Frontend**
-
-`JavaScript` `React` `HTML` `CSS` `Tailwind CSS`
-
-**Backend & Database**
-
-`Node.js` `Express.js` `MongoDB` `Mongoose` `Redis`
-
-**AI & GenAI**
-
-`LangChain.js` `LangGraph.js` `RAG` `Groq` `Voyage AI` `Vector Search`
-
-**Tools & Infrastructure**
-
-`Git` `GitHub` `Docker` `Postman` `AWS` `Vercel` `Render`
-
-### Selected Projects
-
-**QueryPilot — AI-Powered Data Analysis**
-
-A platform that lets users upload CSV, XLSX and PDF files and analyze their data using natural language questions.
-
-`React` `Node.js` `MongoDB` `LangChain` `LangGraph` `Redis`
-
-**AI Software Engineering Agent**
-
-An AI-powered engineering assistant built with JavaScript and agent-based workflows.
-
-`Node.js` `LangChain.js` `LangGraph.js` `Groq`
-
-### Open Source
-
-**OpenAgent — Merged Contribution**
-
-Contributed a bug fix to improve conversation activity timestamp updates when assistant responses fail, including regression tests.
-
-[View my contributions](https://github.com/shashank814)
+[GitHub](https://github.com/shashank814) · [LinkedIn](https://www.linkedin.com/in/shashank-singh-92b52b249) · [Email](mailto:sshingh456@email.com)
 
 ---
 
-### GitHub Activity
+## About Me
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=shashank814&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=shashank814\&show_icons=true\&hide_border=true\&theme=transparent)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shashank814&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=shashank814\&layout=compact\&hide_border=true\&theme=transparent)" />
-\</p>
+I'm a Computer Science undergraduate passionate about building full-stack applications and exploring Generative AI.
 
-\<p align="center">
-&#x20; \<i>Building, learning, and contributing — one commit at a time.\</i>
-\</p>
+- 🎓 B.Tech in Computer Science (2023–2027)
+- 💻 Building applications with the MERN stack.
+- 🤖 Exploring LLMs, RAG, LangChain.js and LangGraph.js.
+- 🌱 Learning Docker, DevOps and system design.
+- 🌍 Contributing to open-source projects.
+
+## Tech Stack
+
+**Frontend**
+
+JavaScript · React · HTML · CSS · Tailwind CSS
+
+**Backend**
+
+Node.js · Express.js · REST APIs
+
+**Database & Caching**
+
+MongoDB · Mongoose · Redis
+
+**Generative AI**
+
+LangChain.js · LangGraph.js · Groq · RAG · Vector Search · Voyage AI
+
+**Tools & Platforms**
+
+Git · GitHub · Postman · Docker · AWS · Vercel · Render
+
+---
+
+## Featured Projects
+
+### QueryPilot
+
+AI-powered data analysis platform that lets users upload CSV, XLSX and PDF files and ask questions about their data using natural language.
+
+**Technologies:** React, Node.js, Express, MongoDB, LangChain, LangGraph, Groq, Redis.
+
+### AI Software Engineering Agent
+
+An AI-powered software engineering assistant built with JavaScript and agent-based workflows.
+
+**Technologies:** Node.js, LangChain.js, LangGraph.js, Groq.
+
+---
+
+## Open Source Contributions
+
+**OpenAgent**
+
+- Contributed a bug fix for conversation activity timestamp updates when assistant responses fail.
+- Added regression tests for the issue.
+- Successfully merged pull request.
+
+[Explore my GitHub contributions](https://github.com/shashank814)
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shashank814&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashank814&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+*Building projects, solving problems, and contributing to open source.*
