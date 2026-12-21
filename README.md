@@ -1,70 +1,136 @@
-<h2 align="center">👋 Hi, I'm Shashank Singh</h2>
+&#x20;\<h2 align="center">👋 Hi, I'm Shashank Singh\</h2>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=MERN+Stack+Developer;Full+Stack+Web+Developer;CSE+Undergraduate;Building+Modern+Web+Apps&center=true&width=500&height=45">
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com/?lines=MERN+Stack+Developer;Full+Stack+Developer;GenAI+%26+RAG+Enthusiast;Open+Source+Contributor;Building+AI-Powered+Applications&center=true&width=550&height=45](https://readme-typing-svg.demolab.com/?lines=MERN+Stack+Developer;Full+Stack+Developer;GenAI+%26+RAG+Enthusiast;Open+Source+Contributor;Building+AI-Powered+Applications\&center=true\&width=550\&height=45)"> \</p>
+
+\<p align="center">   \<a href="[https://github.com/shashank814](https://github.com/shashank814)">     \<img src="[https://komarev.com/ghpvc/?username=shashank814&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shashank814\&label=Profile%20Views\&color=0e75b6\&style=flat)" />   \</a> \</p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🚀 MERN Stack Developer  
-- 🎓 B.Tech CSE Student (2023–2027)  
-- 🔐 Interested in secure authentication systems  
-- 💳 Experience with payment gateway integrations  
-- 🌐 Love working with APIs & cloud services  
-- 🎯 Focused on clean, scalable code  
+- 🚀 Full Stack Developer specializing in the MERN stack.
+- 🎓 B.Tech Computer Science Engineering Student (2023–2027).
+- 🤖 Exploring Generative AI, LLMs, RAG, and AI-powered applications.
+- 🧠 Working with LangChain.js, LangGraph.js, and Vector Search.
+- 🌱 Learning Docker, DevOps, and scalable backend architectures.
+- 💻 Contributing to open-source projects and solving real-world issues.
+- 🔐 Interested in secure authentication, API development, and system design.
+- 🎯 Focused on writing clean, maintainable, and scalable code.
 
 ---
 
-## 🌐 Socials
+## 🌐 Connect With Me
 
-<p>
-  <a href="https://www.linkedin.com/in/shashank-singh-92b52b249">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/shashank814">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="mailto:sshingh456@email.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/shashank-singh-92b52b249](https://www.linkedin.com/in/shashank-singh-92b52b249)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/shashank814](https://github.com/shashank814)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:sshingh456\@email.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 💻 Tech Stack
 
-### 🚀 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css)
+### 🚀 Frontend Development
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 
-### 🗄 Database & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
-![Mongoose](https://img.shields.io/badge/Mongoose-800000?style=flat-square)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square)
 
-### 🧰 Tools & Services
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman)
-![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe)
-![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square)
-![Clerk](https://img.shields.io/badge/Clerk.dev-3E4EFF?style=flat-square)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=flat-square)
-![Brevo](https://img.shields.io/badge/Brevo_SMTP-0092FF?style=flat-square)
-![Inngest](https://img.shields.io/badge/Inngest-000000?style=flat-square)
-![TMDb](https://img.shields.io/badge/TMDb_API-01B4E4?style=flat-square)
+
+\
+
+
+### ⚙️ Backend Development
+
+
+\
+
+
+### 🤖 Generative AI & LLM
+
+
+
+
+
+\
+
+
+### 🗄 Database & Caching
+
+
+\
+
+
+### ☁️ DevOps & Cloud
+
+
+
+
+\
+
+
+### 🧰 Tools & Integrations
+
+
+
+
+
+
+\
+
 
 ---
 
-## 💬 Dev Quote
+## 🚀 Featured Projects
 
-> *“First, solve the problem. Then, write the code.”*  
-— John Johnson
+### 🔹 QueryPilot
+
+An AI-powered data analysis platform that allows users to upload CSV, XLSX, and PDF files and ask questions using natural language.
+
+**Tech:** React, Node.js, Express, MongoDB, LangChain, LangGraph, Groq, Vector Search, Redis.
+
+### 🔹 AI Software Engineering Agent
+
+An AI-powered software engineering assistant built using JavaScript and agent-based workflows.
+
+**Tech:** Node.js, LangChain.js, LangGraph.js, Groq.
+
+---
+
+## 🌟 Open Source Contributions
+
+- Contributing to open-source projects and working on real-world issues.
+- Successfully contributed to **OpenAgent** with a merged pull request.
+- Worked on improving application behavior, fixing bugs, and adding regression tests.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=shashank814&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=shashank814\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shashank814&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shashank814\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=shashank814&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shashank814\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 💬 Developer Quote
+
+> "First, solve the problem. Then, write the code."
+>
+> — John Johnson
+
+\<p align="center">
+&#x20; ⭐ \<b>Thanks for visiting my profile! Feel free to explore my repositories and connect with me.\</b>
+\</p>
+
 
